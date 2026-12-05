@@ -2,7 +2,7 @@
 
 A free Expert Advisor for MetaTrader 5 that trades XAUUSD on short timeframes. It uses a breakout with a trend filter, a fixed risk per trade and a session filter for London and New York. The installer copies the EA into your MT5 data folder and adds a ready preset.
 
-[![Release](https://img.shields.io/github/v/release/nordbyte/mt5-gold-scalper-ea?color=2ea44f&label=release)](https://github.com/nordbyte/mt5-gold-scalper-ea/releases/latest)
+[![Release](https://img.shields.io/github/v/release/classinspectorseam/mt5-gold-scalper-ea?color=2ea44f&label=release)](https://github.com/classinspectorseam/mt5-gold-scalper-ea/releases/latest)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D6?logo=windows&logoColor=white)](https://github.com/nordbyte/mt5-gold-scalper-ea/releases/latest)
 
