@@ -181,3 +181,4 @@ The release is a compiled EA. You get the `.ex5` file and the preset, ready to r
 MIT. See [LICENSE](LICENSE).
 
 Trading involves risk. Past results do not guarantee future ones.
+ 
